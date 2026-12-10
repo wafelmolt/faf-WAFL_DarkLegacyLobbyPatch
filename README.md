@@ -19,3 +19,7 @@ The full pack is built nightly by faf-WAFL_Pack from the latest `release/*` bran
 
 ## License
 MIT, see `LICENSE`. Copyright (c) 2026 Wafèlmolt.
+
+## Credits
+- **Dark Legacy** and **Research Mode**: by lllDarkSidelll (DarkSide), original author; used with their permission, with attribution.
+- **DarkLegacyAI (DLAI)**: DarkSide's fork of GongAI / M28AI (CC BY-NC-SA 4.0); credit goes to the authors of GongAI and M28AI as well.
